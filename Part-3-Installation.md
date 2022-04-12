@@ -62,3 +62,8 @@ spec:
             port:
               number: 80
 ```
+```
+sudo kubectl apply -f ingress.yaml -n argocd
+```
+
+## Change password
