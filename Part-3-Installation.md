@@ -59,3 +59,8 @@ sudo kubectl -n argocd patch secret argocd-secret \
 sudo kubectl apply -f project.yaml -n argocd
 sudo kubectl apply -f application.yaml -n argocd
 ```
+
+## Port forwarding
+```
+sudo kubectl port-forward svc/wil-playground -n dev 8888:8888
+```
