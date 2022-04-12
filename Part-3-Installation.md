@@ -67,3 +67,11 @@ sudo kubectl apply -f ingress.yaml -n argocd
 ```
 
 ## Change password
+Use https://bcrypt-generator.com/ to generate hash.
+```
+sudo kubectl -n argocd patch secret argocd-secret \
+  -p '{"stringData": {
+    "admin.password": "$2a$12$px3TAQ7CeurPy.dBLjyjD.W6hE9O3wNdpI.OKaoxxDDs1IVMPKd5O",
+    "admin.passwordMtime": "'$(date +%FT%T%Z)'"
+  }}'
+```
