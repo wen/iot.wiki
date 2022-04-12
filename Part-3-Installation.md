@@ -29,3 +29,26 @@ curl -OL https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/ins
           valueFrom:
 sudo kubectl apply -n argocd -f install.yaml
 ```
+
+## ingress.yaml
+```
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: argocd-ingress
+  labels:
+    app: argocd
+  annotations:
+    ingress.kubernetes.io/ssl-redirect: "false"
+spec:
+  rules:
+  - http:
+      paths:
+      - path: /
+        pathType: Prefix
+        backend:
+          service:
+            name: argocd-server
+            port:
+              number: 80
+```
