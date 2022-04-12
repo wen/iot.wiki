@@ -16,7 +16,9 @@ curl -s https://raw.githubusercontent.com/k3d-io/k3d/main/install.sh | bash
 
 ## Install argocd
 ```
-kubectl create namespace argocd
-kubectl create namespace dev
-kubectl apply -n argocd -f https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
+sudo kubectl create namespace argocd
+sudo kubectl create namespace dev
+curl -OL https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
+# tweak install.yaml but not sure for now
+sudo kubectl apply -n argocd -f install.yaml
 ```
