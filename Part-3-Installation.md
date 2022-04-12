@@ -20,5 +20,12 @@ sudo kubectl create namespace argocd
 sudo kubectl create namespace dev
 curl -OL https://raw.githubusercontent.com/argoproj/argo-cd/stable/manifests/install.yaml
 # tweak install.yaml but not sure for now
+      containers:
+      - command:
+        - argocd-server
+        - --insecure # add this to disable tls
+        env:
+        - name: ARGOCD_SERVER_INSECURE
+          valueFrom:
 sudo kubectl apply -n argocd -f install.yaml
 ```
