@@ -75,3 +75,8 @@ sudo kubectl -n argocd patch secret argocd-secret \
     "admin.passwordMtime": "'$(date +%FT%T%Z)'"
   }}'
 ```
+
+```
+sudo kubectl apply -f project.yaml -n argocd
+sudo kubectl apply -f application.yaml -n argocd
+```
