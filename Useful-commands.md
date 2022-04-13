@@ -11,3 +11,6 @@ sudo kubectl get ns
 ```
 sudo kubectl get pods -n dev
 ```
+
+## Connect to a running pod
+```kubectl exec --stdin --tty argocd-repo-server-8576d68689-5sgg2 -n argocd -- /bin/bash```
