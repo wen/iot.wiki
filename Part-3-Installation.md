@@ -62,5 +62,5 @@ sudo kubectl apply -f application.yaml -n argocd
 
 ## Port forwarding
 ```
-sudo kubectl port-forward svc/wil-playground -n dev 8888:8888 > /dev/null 2>&1
+sudo kubectl port-forward --address 0.0.0.0 svc/wil-playground -n dev 8888:8888 > /dev/null 2>&1
 ```
