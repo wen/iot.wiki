@@ -1,17 +1,20 @@
+# Summary
 Three web applications are run in one K3s server instance and accessible depending on the `Host` used when making a request to the IP address `192.168.42.11`.
 
 **Application 1** has 1 replica and is accessible if request includes a header `Host: app1.com`<br/>
 **Application 2** has 3 replicas and is accessible if request includes a header `Host: app2.com`<br/>
 **Application 3** has 1 replica and is accessible by default or contains undefined value of request header `Host`.
 
+## View diagram of p2's environment
 <details>
-<summary>View diagram of p2's environment</summary>
+<summary>Expand</summary>
 
 <img alt="Diagram of p2 environment" src="https://user-images.githubusercontent.com/22397481/163712753-c335cd0d-fedc-404e-b83c-f6b37a02a2ee.png">
 </details>
 
+## Start and provision the vagrant environment of p2
 <details>
-<summary>Start and provision the vagrant environment of p2</summary>
+<summary>Expand</summary>
 
 ```shell
 vagrant up
@@ -29,8 +32,9 @@ Bringing machine 'suchoS' up with 'virtualbox' provider...
 ```
 </details>
 
+## Check status of cluster and created resources such as pods, services, deployments and replicas
 <details>
-<summary>Check status of cluster and created resources such as pods, services, deployments and replicas.</summary>
+<summary>Expand</summary>
 
 ```sh
 vagrant ssh suchoS --command "kubectl get all"
@@ -60,8 +64,9 @@ Connection to 127.0.0.1 closed.
 ```
 </details>
 
+## View Ingress
 <details>
-<summary>View Ingress</summary>
+<summary>Expand</summary>
 
 ```shell
 vagrant ssh suchoS --command "kubectl describe ingress"
@@ -84,9 +89,9 @@ Connection to 127.0.0.1 closed.
 ```
 </details>
 
-
+## Browse to check that the virtual machine is correctly configured
 <details>
-<summary>Browse to check that the virtual machine is correctly configured</summary>
+<summary>Expand</summary>
 
 > <details>
 > <summary>app1 with one replica</summary>
