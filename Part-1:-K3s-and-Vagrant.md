@@ -25,7 +25,11 @@ VAGRANT_VAGRANTFILE=Vagrantfile_two vagrant ssh
 
 # Vagrantfile #1
 <details>
-<summary>First implementation of p1</summary>
+<summary>First implementation of p1</summary><br/>
+
+The IP addresses are dedicated on the eth1 interface.<br/>
+The IP of the first machine (Server) is 192.168.42.110/24<br/>
+The IP of the second machine (ServerWorker) is 192.168.42.111/24
 
 ```shell
 VAGRANT_VAGRANTFILE=Vagrantfile vagrant up
