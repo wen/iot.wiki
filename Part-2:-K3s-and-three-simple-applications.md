@@ -32,7 +32,7 @@ Bringing machine 'suchoS' up with 'virtualbox' provider...
 ```
 </details>
 
-## Check status of cluster and created resources such as pods, services, deployments and replicas
+## Check created resources such as pods, services, deployments and replicas
 <details>
 <summary>Expand</summary>
 
