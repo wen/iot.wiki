@@ -32,7 +32,11 @@ VAGRANT_VAGRANTFILE=Vagrantfile vagrant up
 Bringing machine 'yewenS' up with 'virtualbox' provider...
 Bringing machine 'yewenSW' up with 'virtualbox' provider...
 [...]
-
+VAGRANT_VAGRANTFILE=Vagrantfile vagrant ssh yewenS --command "kubectl get node -o wide"
+NAME      STATUS   ROLES                  AGE   VERSION        INTERNAL-IP      EXTERNAL-IP   OS-IMAGE                KERNEL-VERSION           CONTAINER-RUNTIME
+yewensw   Ready    <none>                 10m   v1.22.7+k3s1   192.168.42.111   <none>        CentOS Linux 7 (Core)   3.10.0-1127.el7.x86_64   containerd://1.5.9-k3s1
+yewens    Ready    control-plane,master   15m   v1.22.7+k3s1   192.168.42.110   <none>        CentOS Linux 7 (Core)   3.10.0-1127.el7.x86_64   containerd://1.5.9-k3s1
+Connection to 127.0.0.1 closed.
 ```
 </details>
 
