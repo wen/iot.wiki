@@ -164,5 +164,4 @@ Install a plugin [ModHeader](https://addons.mozilla.org/en-US/firefox/addon/modh
 > <img alt="app3" src="https://user-images.githubusercontent.com/22397481/163832594-3871431d-e29e-4eb5-b662-dd1bdd005d46.png">
 > <img alt="app3default" src="https://user-images.githubusercontent.com/22397481/163832620-1bb64445-8a08-4b72-a523-cb511e412079.png">
 > </details>
-<details>
 </details>
