@@ -2,8 +2,9 @@
 
 # Deprecated : Install on local computer
 
-**This part is deprecated as it caused a lot of waste of time once the environment is configured. Unless you have a powerful computer.**
-
+This part is deprecated as it caused a lot of waste of time once the environment is configured. Unless you have a powerful computer.**
+<details>
+<summary>Depricated steps</summary>
 ~~Download and install [CentOS-7-x86_64-Minimal-2009.iso](http://centos.mirror.ate.info/7.9.2009/isos/x86_64/CentOS-7-x86_64-Minimal-2009.iso) on VirtualBox.~~
 
 ~~To be able create and run VMs within the guest VM a nested virtualization needs to be enabled through command line.~~
