@@ -91,7 +91,7 @@ Connection to 127.0.0.1 closed.
 
 ## Browse to check that the virtual machine is correctly configured
 <details>
-<summary>Expand</summary>
+<summary>Using curl</summary>
 
 > <details>
 > <summary>app1 with one replica</summary>
