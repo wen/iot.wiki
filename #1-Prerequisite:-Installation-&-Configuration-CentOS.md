@@ -1,6 +1,6 @@
 # Create a virtual machine on Cloud
 
-# Deprecated : Install on local computer
+# Install on local computer (deprecated)
 
 This part is deprecated as it caused a lot of waste of time once the environment is configured. Unless you have a powerful computer.**
 <details>
