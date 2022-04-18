@@ -2,10 +2,38 @@
 <summary>Vagrant useful commands</summary>
 
 > <details>
+> <summary>Specify Vagrantfile with customized name</summary>
+> 
+> ```shell
+> VAGRANT_VAGRANTFILE=Vagrantfile_one vagrant up
+> ```
+> </details>
+> <details>
 > <summary>Show list of all added boxes</summary>
 > 
 > ```shell
 > vagrant box list
+> ```
+> </details>
+> <details>
+> <summary>Stop and delete the vagrant machine</summary>
+> 
+> ```shell
+> vagrant destroy
+> ```
+> </details>
+> <details>
+> <summary>Overview global status Vagrant environments</summary>
+> 
+> ```shell
+> vagrant global-status
+> ```
+> </details>
+> <details>
+> <summary></summary>
+> 
+> ```shell
+> 
 > ```
 > </details>
 </details>
