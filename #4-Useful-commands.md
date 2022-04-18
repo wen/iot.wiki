@@ -5,7 +5,7 @@
 > <summary>Specify Vagrantfile with customized name</summary>
 > 
 > ```shell
-> VAGRANT_VAGRANTFILE=Vagrantfile_one vagrant up
+> VAGRANT_VAGRANTFILE=<Vagrantfile> vagrant up
 > ```
 > </details>
 > <details>
@@ -19,7 +19,7 @@
 > <summary>Stop and delete the vagrant machine</summary>
 > 
 > ```shell
-> vagrant destroy
+> vagrant destroy <vm_name|vm_id>
 > ```
 > </details>
 > <details>
@@ -27,6 +27,13 @@
 > 
 > ```shell
 > vagrant global-status
+> ```
+> </details>
+> <details>
+> <summary>Execute an SSH command directly</summary>
+> 
+> ```shell
+> vagrant ssh <vm_name|vm_id> --command "<shell_command>"
 > ```
 > </details>
 > <details>
