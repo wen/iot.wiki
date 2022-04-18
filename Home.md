@@ -1,4 +1,7 @@
 # Inception of Things
+_Have you heard about that recursion joke?_
+
+📚 [Here](https://github.com/wen/iot/wiki) is the Wiki page of the project.
 
 <img width="400px" align="right" alt="Curve Inception of Things" src="https://user-images.githubusercontent.com/22397481/163789570-6e50e533-786f-4af4-8f2f-9151bb38d30f.png">
 
