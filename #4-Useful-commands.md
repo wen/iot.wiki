@@ -1,4 +1,16 @@
 <details>
+<summary>Virtual Box useful commands</summary>
+
+> <details>
+> <summary>List all available virtual machines</summary>
+> 
+> ```shell
+> VBoxManage list vms
+> ```
+> </details>
+</details>
+
+<details>
 <summary>Vagrant useful commands</summary>
 
 > <details>
