@@ -5,7 +5,14 @@
 > <summary>List all available virtual machines</summary>
 > 
 > ```shell
-> VBoxManage list vms
+> vboxmanage list vms
+> ```
+> </details>
+> <details>
+> <summary>List all running virtual machines</summary>
+> 
+> ```shell
+> vboxmanage list runningvms
 > ```
 > </details>
 </details>
