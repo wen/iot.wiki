@@ -1,6 +1,6 @@
 **Requirements**
   - GitLab instance must run locally
-  - CGitLab must work with the cluster
+  - GitLab must work with the cluster
   - A dedicated namespace named `gitlab` must be created
   - Everything done in [Part 3](https://github.com/42lan/inception-of-things/wiki/Part-3:-K3d-and-Argo-CD) must work with the local GitLab
     
